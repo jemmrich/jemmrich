@@ -3,5 +3,9 @@
 </p>
 
 <p align="center">
-<a href="https://ideate.philtech.ventures/">Ideate</a> · <a href="https://www.jamesemmrich.com/">My Professional Website</a> · <a href="https://asteroids.philtech.ventures/">Play Asteroids</a> · <a href="https://github.com/jemmrich/english_vocab">Rust project</a>
+  <a href="https://ideate.philtech.ventures/">Ideate</a> · <a href="https://www.jamesemmrich.com/">My Professional Website</a> · <a href="https://asteroids.philtech.ventures/">Play Asteroids</a> · <a href="https://github.com/jemmrich/english_vocab">Rust project</a>
+</p>
+
+<p align="center">
+  <a href="https://www.philtech.ventures/">See All My Projects @ PhilTech Ventures</a>
 </p>
