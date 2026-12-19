@@ -30,7 +30,7 @@
 
 <p align="center">
   <a href="https://www.philtech.ventures/">
-    <img src="./portfolio/philtech-ventures.png"/><br />
+    <img src="./portfolio/philtech-ventures.png" style="border-radius: 5px" /><br />
     See All My Projects @ PhilTech Ventures
   </a>
 </p>
