@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">JE split monogram favicon</title>
+  <desc id="desc">A rounded square split vertically into dark and light halves with a white J on the left and a dark E on the right.</desc>
+
+  <defs>
+    <clipPath id="rounded">
+      <rect x="32" y="32" width="448" height="448" rx="96" ry="96"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+    <rect x="32" y="32" width="224" height="448" fill="#171d23"/>
+    <rect x="256" y="32" width="224" height="448" fill="#f7f7f5"/>
+  </g>
+
+  <rect x="32.75" y="32.75" width="446.5" height="446.5" rx="95.25" ry="95.25"
+        fill="none" stroke="#8b939a" stroke-width="1.5"/>
+
+  <text x="176" y="335"
+        text-anchor="middle"
+        font-family="Manrope, Inter, Arial, sans-serif"
+        font-size="250"
+        font-weight="600"
+        fill="#f7f7f5">J</text>
+
+  <text x="346" y="335"
+        text-anchor="middle"
+        font-family="Manrope, Inter, Arial, sans-serif"
+        font-size="250"
+        font-weight="600"
+        fill="#171d23">E</text>
+</svg>
