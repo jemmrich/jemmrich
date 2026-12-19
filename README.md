@@ -20,7 +20,7 @@
     </td>
     <td align="center">
       <a href="https://asteroids.philtech.ventures/">
-        <img src="./portfolio/prj-asteroids-icon.gif" width="64" style="border-radius: 15px"/><br/>
+        <img src="./portfolio/prj-asteroids-icon.png" width="64" style="border-radius: 15px"/><br/>
         Play<br />
         Asteroids</a>
       </a>
