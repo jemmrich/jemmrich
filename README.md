@@ -3,7 +3,7 @@
 </p>
 
 
-<table align="center">
+<table align="center" border="0" width="70%">
   <tr>
     <td align="center" valign="top">
       <a href="https://ideate.philtech.ventures/">
